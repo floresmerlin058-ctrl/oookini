@@ -1,0 +1,65 @@
+body {
+    background-color: #cce6e0;
+    font-family: georgia, serif; 
+    color: #1A1A1A;
+}
+
+h1 {
+    color: #1ebca7;
+    font-size: 2.5em;
+}
+header {
+    padding: 1.5rem 2rem;
+    border-bottom: 1px solid 66A3FF;
+}
+nav a { 
+    color: #1ccfc3;
+}
+main {
+padding: 3rem 2rem; 
+max-width: 800px;
+margin: 0 auto;
+}
+.metodo-titulo {
+    font-size: 1.1rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin-bottom: 0.35rem;
+    color: #1ebca7;
+}
+.precio{
+    font-weight: bold;
+    color:#1ccfc3
+}
+   
+footer {
+    padding: 1.5rem 2rem;
+    border-top: 1px solid
+    #97d2bc;
+.imagen-centrada 
+    display: block;
+    margin: auto;
+    width: 300px;
+}
+.horarios {
+    margin: 30px 160px;
+}
+
+#contador-Tazas {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #5B9B8E
+}
+
+#boton-reservar {
+    display: block;
+    margin-top: 1rem;
+    padding: 0.5rem 1.25rem; 
+    background-color: #5B9B8E
+    Color: #F2F0EA;
+    border: none;
+    font-family: Georgia, serif; 
+    font-size: 1rem; 
+    cursor: pointer;
+}
+
